@@ -66,6 +66,7 @@ There's a lot of cool projects here that I have no association with. Run them at
 - [ADSB-TUI](https://github.com/WPTK/ADSB-TUI) Watch planes from your own readsb or dump1090-fa receiver, sortable table next to a radar scope
 - [apachetop](https://github.com/tessus/apachetop) display information from a running copy of Apache.
 - [atop](https://github.com/Atoptool/atop/) root level system and process monitor for Linux
+- [asset_vwr](https://https://github.com/je3pp/asset_vwr) A financial asset dashboard for people who live in the shell. 
 - [Backlog.md](https://github.com/MrLesk/Backlog.md) A tool for managing project collaboration between humans and AI Agents in a git ecosystem
 - [bandwhich](https://github.com/imsnif/bandwhich) Terminal bandwidth utilization tool
 - [bashtop](https://github.com/aristocratos/bashtop) Resource manager written in bash
